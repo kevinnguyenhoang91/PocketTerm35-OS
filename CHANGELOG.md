@@ -48,6 +48,9 @@
   ClockworkPi's firmware.
 - A restarted pt35d clears the bindings the last one left. An old Mouse
   mode no longer keeps the D-pad moving the cursor until a reboot.
+- The AI agent's llama.cpp is b12658, which fixes CVE-2026-137057,
+  CVE-2026-134540 and CVE-2026-138092. To update an existing agent, run
+  `sudo pt35-ai model` with the model you use.
 
 ## 0.4.6 (2026-11-14)
 
