@@ -16,8 +16,8 @@ set -euo pipefail
 # LFM3 needs b11960 or later. The prebuilt picks the A76's dot-product kernels
 # at run time. A native build from source measured no faster, and KleidiAI
 # 10% slower.
-LLAMA_CPP_TAG=b12034
-LLAMA_CPP_SHA256=ed19b95e95c9bdf42bdf88d9930400f648bf619a5f48b4bb7b5ab2d7d365aef9
+LLAMA_CPP_TAG=b12658
+LLAMA_CPP_SHA256=67f16093780d656a67f60e21bba72fd5798f5ed50681350362e7c0b30009c9fd
 LLAMA_SWAP_VERSION=257
 LLAMA_SWAP_SHA256=8fb15ff81108064eaedf95af58212be9d7f43775841e1099387dfa823e5ca2b1
 # darkwire is in development, so it is not pinned: its own installer decides.
